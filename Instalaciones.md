@@ -9,3 +9,8 @@ o
 yarn add
 ```
 3. Ejecutar Npm start
+
+
+
+
+[Para mayor informacion visite esta pagina](/Home)
