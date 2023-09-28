@@ -13,4 +13,4 @@ yarn add
 
 
 
-[Para mayor informacion visite esta pagina](/Home)
+[Para mayor informacion visite esta pagina](Home)
